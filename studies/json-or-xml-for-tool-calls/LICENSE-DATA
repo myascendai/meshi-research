@@ -1,0 +1,15 @@
+Data, figures and documentation in this repository are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Thomas Zhao
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/
+
+Covered: data/, figures/, json_xml_v6/cases.json, json_xml_v6/gold.json,
+json_xml_v6/human_review.json, and the Markdown documentation.
+Code (*.py) is covered by LICENSE (MIT).

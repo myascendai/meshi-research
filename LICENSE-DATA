@@ -1,0 +1,14 @@
+Data, figures, prompts, rubrics, and documentation in this repository are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Meshi / Thomas Zhao
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/
+
+Covered: data/, figures/, prompts/, methodology/, and Markdown documentation across
+all study directories. Code (*.py, *.ts, *.js, *.sh) is covered by LICENSE (MIT).

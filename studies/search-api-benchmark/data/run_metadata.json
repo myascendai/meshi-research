@@ -1,0 +1,42 @@
+{
+  "run_start_utc": "2026-09-17T03:24:40.276Z",
+  "run_end_utc": "2026-09-17T04:23:04.327Z",
+  "providers": [
+    "google_rapidapi",
+    "google_apify",
+    "exa_people",
+    "tavily_basic",
+    "parallel_fast"
+  ],
+  "providers_skipped": [],
+  "flags": {
+    "masks": "name+company,name+title+company,name+prev-company",
+    "sets": "positives,pairs,negatives",
+    "limit": "all",
+    "numResults": "10",
+    "timeoutMs": "45000",
+    "vendorRpm": "60",
+    "vendorConcurrency": "5"
+  },
+  "error_rows": 0,
+  "list_price_usd_per_call": {
+    "google_rapidapi": null,
+    "google_apify": 0.0005,
+    "exa_people": 0.007,
+    "tavily_basic": 0.008,
+    "parallel_fast": 0.001
+  },
+  "negative_verification_funnel": {
+    "candidates_drawn": 60,
+    "verdict_none": 42,
+    "kept": 40,
+    "spares": 2,
+    "rejected_found": 14,
+    "rejected_plausible": 4,
+    "source": "candidates_drawn and verdict_none from the private sample README; kept/rejected counts from row-level files"
+  },
+  "cache_probe_run_start_utc": {
+    "baseline": "2026-09-16T20:17:56.210Z",
+    "speed_tiers": "2026-09-16T20:53:41.215Z"
+  }
+}

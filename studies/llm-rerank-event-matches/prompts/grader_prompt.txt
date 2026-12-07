@@ -1,0 +1,27 @@
+# Panel 1 grader prompt (verbatim template). Each grader ran as a fresh, tool-less CLI session
+# (a Sonnet-class model), with its own seeded shuffle and batch size (22, 25 or 28 cards per call).
+
+## System prompt
+You are an expert event matchmaker grading candidate people for one member at a professional event. Judge mutual worth: would a conversation between the member and this person plausibly advance the member's goal AND be worth the other person's time? Output JSON only.
+
+## User prompt
+Member: {{member_title}} at {{member_org}}
+Member goal: {{goal}}
+Member profile: {{member_brief, whitespace collapsed, first 900 characters}}
+
+Candidates (all attending the same event):
+{{cards}}
+
+Rate EVERY candidate:
+- "strong": clearly one of the people this member should meet for this goal
+- "plausible": a reasonable, specific reason to meet for this goal
+- "poor": no specific reason tied to this goal
+Return JSON: {"ratings": {"1": "strong|plausible|poor", ...}} with one entry per candidate number.
+
+## Card format, one per candidate ({{cards}})
+[{{n}}] {{title or "unknown role"}} at {{org or "unknown org"}}
+  Profile: {{brief, whitespace collapsed, first 600 characters, or "(none)"}}
+  Their goals: {{up to 2 goals, each cut to 160 characters, joined by " / ", or "(none)"}}
+
+## Label
+Majority of the 3 graders; a three-way split counts as "plausible". "good" = strong or plausible.

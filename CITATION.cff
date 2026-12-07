@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Meshi Research: Benchmarks, Evaluation Data, and Reproduction Scripts"
+message: "If you use these evaluation harnesses, anonymized datasets, or methodologies, please cite the relevant blog post or this repository."
+type: dataset
+authors:
+  - family-names: Zhao
+    given-names: Thomas
+    affiliation: Meshi
+repository-code: "https://github.com/myascendai/meshi-research"
+url: "https://meshi.io/blog"
+license: MIT
+date-released: "2026-12-07"
+keywords:
+  - agentic-engineering
+  - llm-evaluation
+  - llm-as-a-judge
+  - tool-calling
+  - model-cascades
+  - entity-resolution
+  - reranking

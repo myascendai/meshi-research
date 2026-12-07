@@ -1,0 +1,289 @@
+## original main / luna
+  any_format_error: 9
+  any_valid_generation: 479
+  gen_failed: 9
+  gen_failed_jj: 3
+  gen_failed_jx: 1
+  gen_failed_ok_final_only: 2
+  gen_failed_ok_final_only_jj: 1
+  gen_failed_ok_final_only_jx: 0
+  gen_failed_ok_final_only_sj: 1
+  gen_failed_ok_final_only_xj: 0
+  gen_failed_ok_final_only_xx: 0
+  gen_failed_phase_pattern=commentary+final_answer: 3
+  gen_failed_phase_pattern=final_answer: 6
+  gen_failed_sj: 2
+  gen_failed_xj: 2
+  gen_failed_xx: 1
+  gen_ok_but_final_only_fails: 2
+  gen_ok_but_final_only_fails_pattern=commentary+final_answer_final_empty=True_commentary_parses=True: 2
+  gen_ok_final_only: 1371
+  gen_ok_recorded: 1371
+  gen_with_commentary: 10
+  gen_with_commentary_failed: 3
+  generations: 1380
+  max_output_tokens_observed: 768
+  returned_model=None: 1380
+  seg1_cond_jj: 66
+  seg1_cond_jx: 66
+  seg1_cond_sj: 66
+  seg1_cond_xj: 66
+  seg1_cond_xx: 66
+  seg2_cond_jj: 6
+  seg2_cond_jx: 6
+  seg2_cond_sj: 6
+  seg2_cond_xj: 6
+  seg2_cond_xx: 5
+  seg3_cond_jj: 24
+  seg3_cond_jx: 24
+  seg3_cond_sj: 24
+  seg3_cond_xj: 24
+  seg3_cond_xx: 24
+  stop_finished: 479
+  wf_any_format_error_final_only_incl_broken: 9
+  wf_format_error_after_final_only: 7
+  workflows: 479
+## original main / glm
+  any_format_error: 27
+  any_valid_generation: 478
+  generations_chat_envelope: 1552
+  max_output_tokens_observed: 4531
+  returned_model=glm-5.3: 1552
+  seg1_cond_jj: 66
+  seg1_cond_jx: 65
+  seg1_cond_sj: 65
+  seg1_cond_xj: 66
+  seg1_cond_xx: 65
+  seg2_cond_jj: 6
+  seg2_cond_jx: 6
+  seg2_cond_sj: 6
+  seg2_cond_xj: 6
+  seg2_cond_xx: 7
+  seg3_cond_jj: 24
+  seg3_cond_jx: 24
+  seg3_cond_sj: 24
+  seg3_cond_xj: 24
+  seg3_cond_xx: 24
+  stop_finished: 475
+  stop_format_retry_limit: 3
+  wf_any_format_error_final_only_incl_broken: 0
+  wf_format_error_after_final_only: 0
+  workflows: 478
+## original main windows (first..last request intent, UTC)
+  ('heldout_001', 'glm', 1): 2026-10-28T23:52:49.999700+00:00 .. 2026-10-29T01:10:29.405279+00:00
+  ('heldout_001', 'luna', 1): 2026-10-28T23:54:13.571380+00:00 .. 2026-10-29T01:09:57.635933+00:00
+  ('heldout_002', 'glm', 2): 2026-10-29T03:20:40.564035+00:00 .. 2026-10-29T03:29:23.560511+00:00
+  ('heldout_002', 'luna', 2): 2026-10-29T03:21:05.909245+00:00 .. 2026-10-29T03:28:37.816336+00:00
+  ('heldout_003', 'glm', 3): 2026-10-29T03:41:52.297101+00:00 .. 2026-10-29T04:15:07.187923+00:00
+  ('heldout_003', 'luna', 3): 2026-10-29T03:42:37.537268+00:00 .. 2026-10-29T04:14:00.479847+00:00
+## model/template/variant cells spanning >1 segment: [('glm', 'heldout-fulfillment-all-lines', 'stress')]
+  seg1 templates: 33
+  seg2 templates: 4
+  seg3 templates: 12
+## muse main
+  any_format_error: 432
+  any_valid_generation: 474
+  echo_max_output_tokens=8192: 1504
+  echo_store=True: 1504
+  echo_temperature=1: 1504
+  failed_wf_all_failures_recoverable: 246
+  failed_wf_first_failure_ends_with_finish: 0
+  failed_wf_first_failure_parses_final_only: 250
+  gen_failed: 682
+  gen_failed_jj: 137
+  gen_failed_jx: 139
+  gen_failed_ok_final_only: 678
+  gen_failed_ok_final_only_jj: 137
+  gen_failed_ok_final_only_jx: 138
+  gen_failed_ok_final_only_sj: 143
+  gen_failed_ok_final_only_xj: 135
+  gen_failed_ok_final_only_xx: 125
+  gen_failed_phase_pattern=None: 1
+  gen_failed_phase_pattern=commentary: 1
+  gen_failed_phase_pattern=commentary+None: 680
+  gen_failed_sj: 143
+  gen_failed_xj: 137
+  gen_failed_xx: 126
+  gen_ok_final_only: 1500
+  gen_ok_recorded: 822
+  gen_with_commentary: 681
+  gen_with_commentary_failed: 681
+  generations: 1504
+  max_output_tokens_observed: 6011
+  returned_model=muse-spark-1.3-contributor: 1504
+  seg1_cond_jj: 96
+  seg1_cond_jx: 96
+  seg1_cond_sj: 96
+  seg1_cond_xj: 96
+  seg1_cond_xx: 96
+  stop_finished: 230
+  stop_format_retry_limit: 250
+  wf_any_format_error_final_only_incl_broken: 4
+  wf_format_error_after_final_only: 4
+  workflows: 480
+## muse main window: {('heldout_001', 'muse', 1): ('2026-10-29T04:51:15.982177+00:00', '2026-10-29T08:24:04.093481+00:00')}
+## muse recipe
+  any_format_error: 60
+  any_valid_generation: 64
+  echo_max_output_tokens=8192: 208
+  echo_store=True: 208
+  echo_temperature=1: 208
+  failed_wf_all_failures_recoverable: 38
+  failed_wf_first_failure_ends_with_finish: 0
+  failed_wf_first_failure_parses_final_only: 38
+  gen_failed: 98
+  gen_failed_jj: 15
+  gen_failed_jj_escape: 10
+  gen_failed_jj_finish: 13
+  gen_failed_jj_vocab: 12
+  gen_failed_ok_final_only: 98
+  gen_failed_ok_final_only_jj: 15
+  gen_failed_ok_final_only_jj_escape: 10
+  gen_failed_ok_final_only_jj_finish: 13
+  gen_failed_ok_final_only_jj_vocab: 12
+  gen_failed_ok_final_only_xj: 13
+  gen_failed_ok_final_only_xj_escape: 11
+  gen_failed_ok_final_only_xj_finish: 13
+  gen_failed_ok_final_only_xj_vocab: 11
+  gen_failed_phase_pattern=commentary+None: 98
+  gen_failed_xj: 13
+  gen_failed_xj_escape: 11
+  gen_failed_xj_finish: 13
+  gen_failed_xj_vocab: 11
+  gen_ok_final_only: 208
+  gen_ok_recorded: 110
+  gen_with_commentary: 98
+  gen_with_commentary_failed: 98
+  generations: 208
+  max_output_tokens_observed: 2793
+  returned_model=muse-spark-1.3-contributor: 208
+  seg1_cond_jj: 8
+  seg1_cond_jj_escape: 8
+  seg1_cond_jj_finish: 8
+  seg1_cond_jj_vocab: 8
+  seg1_cond_xj: 8
+  seg1_cond_xj_escape: 8
+  seg1_cond_xj_finish: 8
+  seg1_cond_xj_vocab: 8
+  stop_finished: 26
+  stop_format_retry_limit: 38
+  wf_any_format_error_final_only_incl_broken: 0
+  wf_format_error_after_final_only: 0
+  workflows: 64
+## failure modes (main panel)
+## failure modes / luna
+  error_at_text_start: 4
+  error_class=Expecting value: 4
+  error_class=Extra data: 1
+  error_class=calls must be a nonempty array of at most 64 calls: 1
+  error_class=junk after document element: 1
+  error_class=no element found: 1
+  error_class=not well-formed (invalid token): 1
+  failed_generations: 9
+  failed_generations_jj: 3
+  failed_generations_jx: 1
+  failed_generations_sj: 2
+  failed_generations_xj: 2
+  failed_generations_xx: 1
+  wf_any_format_error_jj: 3
+  wf_any_format_error_jx: 1
+  wf_any_format_error_sj: 2
+  wf_any_format_error_xj: 2
+  wf_any_format_error_xx: 1
+  workflows: 479
+  phase-aware re-parse / luna: 2 of 9 failed generations parse final-only; 2 recorded-valid generations fail final-only; valid 1371 -> 1371 of 1380
+## failure modes / glm
+  error_at_text_start: 1
+  error_class=Expecting ',' delimiter: 4
+  error_class=array children must be item elements: 9
+  error_class=junk after document element: 1
+  error_class=mismatched tag: 5
+  error_class=not well-formed (invalid token): 5
+  error_class=syntax error: 1
+  error_class=unclosed token: 1
+  error_class=unknown or duplicate XML field: 4
+  failed_generations: 30
+  failed_generations_jj: 2
+  failed_generations_jx: 2
+  failed_generations_xj: 16
+  failed_generations_xx: 10
+  wf_any_format_error_jj: 2
+  wf_any_format_error_jx: 1
+  wf_any_format_error_sj: 0
+  wf_any_format_error_xj: 14
+  wf_any_format_error_xx: 10
+  workflows: 478
+  phase-aware re-parse / glm: not applicable, 1552 chat-completions generations carry one message without phases; re-parse equals recorded parse
+## failure modes / muse
+  error_at_text_start: 671
+  error_class=Expecting value: 419
+  error_class=mismatched tag: 1
+  error_class=not well-formed (invalid token): 10
+  error_class=syntax error: 252
+  failed_generations: 682
+  failed_generations_jj: 137
+  failed_generations_jx: 139
+  failed_generations_sj: 143
+  failed_generations_xj: 137
+  failed_generations_xx: 126
+  wf_any_format_error_jj: 89
+  wf_any_format_error_jx: 88
+  wf_any_format_error_sj: 88
+  wf_any_format_error_xj: 86
+  wf_any_format_error_xx: 81
+  workflows: 480
+  phase-aware re-parse / muse: 678 of 682 failed generations parse final-only; 0 recorded-valid generations fail final-only; valid 822 -> 1500 of 1504
+## phase windows (UTC)
+  original capability_001 flash: 2026-10-28T23:02:38.720380+00:00 .. 2026-10-28T23:02:38.720380+00:00 (1 requests)
+  original capability_001 glm: 2026-10-28T23:02:31.478419+00:00 .. 2026-10-28T23:02:37.627568+00:00 (3 requests)
+  original capability_001 kimi: 2026-10-28T23:05:38.728773+00:00 .. 2026-10-28T23:05:51.000253+00:00 (3 requests)
+  original capability_001 luna: 2026-10-28T23:05:57.821236+00:00 .. 2026-10-28T23:05:57.821236+00:00 (1 requests)
+  original diagnostic_001 luna: 2026-10-28T23:22:47.851918+00:00 .. 2026-10-28T23:22:51.748777+00:00 (3 requests)
+  original pilot_001 glm: 2026-10-28T23:25:34.633086+00:00 .. 2026-10-28T23:34:20.283853+00:00 (128 requests)
+  original pilot_001 kimi: 2026-10-28T23:26:28.061728+00:00 .. 2026-10-28T23:26:46.864051+00:00 (7 requests)
+  original pilot_001 luna: 2026-10-28T23:26:48.570704+00:00 .. 2026-10-28T23:33:52.337378+00:00 (115 requests)
+  original pilot_002 kimi: 2026-10-28T23:48:05.761408+00:00 .. 2026-10-28T23:48:05.761408+00:00 (1 requests)
+  original recipe_002 glm: 2026-10-29T04:15:44.076381+00:00 .. 2026-10-29T04:33:24.913150+00:00 (242 requests)
+  original recipe_002 luna: 2026-10-29T04:17:11.601068+00:00 .. 2026-10-29T04:32:24.286629+00:00 (219 requests)
+  original fidelity_001 glm: 2026-10-29T04:33:34.566307+00:00 .. 2026-10-29T04:33:37.303559+00:00 (2 requests)
+  original fidelity_001 luna: 2026-10-29T04:36:37.311520+00:00 .. 2026-10-29T04:37:31.141190+00:00 (28 requests)
+  muse capability_001 muse: 2026-10-29T04:37:55.323858+00:00 .. 2026-10-29T04:38:03.671489+00:00 (3 requests)
+  muse pilot_001 muse: 2026-10-29T04:38:06.569826+00:00 .. 2026-10-29T04:51:03.123199+00:00 (121 requests)
+  muse recipe_001 muse: 2026-10-29T08:24:15.162454+00:00 .. 2026-10-29T08:58:45.520926+00:00 (208 requests)
+  muse fidelity_001 muse: 2026-10-29T08:59:07.878357+00:00 .. 2026-10-29T08:59:19.602087+00:00 (2 requests)
+## original registry (routes omitted): {"flash": {"cap_enforced": true, "endpoint": "/v1/chat/completions", "reasoning_effort": null, "transport": "chat"}, "glm": {"cap_enforced": true, "endpoint": "/v1/chat/completions", "reasoning_effort": "high", "transport": "chat"}, "kimi": {"cap_enforced": true, "endpoint": "/v1/chat/completions", "reasoning_effort": "high", "transport": "chat"}, "luna": {"cap_enforced": false, "endpoint": "/v1/responses", "reasoning_effort": "high", "transport": "responses"}}
+## original treatments: {"chat_roles": "unaltered original messages", "identity_policy": "missing_model_identity_unknown_metadata_v1", "luna_instructions": "Follow the user messages exactly.", "native_tools": false, "temperature": {"chat": 0, "responses": "not supplied"}, "top_p": {"chat": 1, "responses": "not supplied"}}
+## original bounds: {"diagnostic_request_cap": 24, "disk_reserve_bytes": 536870912, "max_generations": 8, "max_output_tokens": 8192, "max_request_bytes": 65536, "max_response_bytes": 4194304, "max_tool_calls": 64, "primary_request_cap": 18892, "request_cap": 11520, "timeout_seconds": 180}
+## muse registry (routes omitted): {"muse": {"cap_enforced": null, "endpoint": "/v1/responses", "reasoning_effort": "high", "transport": "responses"}}
+## muse treatments: {"common_instructions": "Follow the user messages exactly.", "identity_policy": "missing_model_request_route_only_v1", "native_tools": false, "reasoning_effort": "high", "reasoning_summary": "auto", "store": false, "temperature": "not supplied", "top_p": "not supplied"}
+## muse bounds: {"diagnostic_request_cap": 0, "disk_reserve_bytes": 536870912, "max_generations": 8, "max_output_tokens": 8192, "max_request_bytes": 65536, "max_response_bytes": 4194304, "max_tool_calls": 64, "primary_request_cap": 4723, "request_cap": 3840, "timeout_seconds": 180}
+## source manifest sha256: {6: '80230bb5', 7: '55da4a80', 8: '8604be6e'}
+## scientific files: 19 identical across segments and Muse: True
+## files differing seg1->seg3: ['audit.py', 'local.py', 'test_audit.py', 'test_local.py']
+## collector definitions changed seg1->seg3: ['_prior_state', '_public_config']
+## contrasts (pp): estimate | 95% percentile | Bonferroni-adjusted 99.44% percentile
+  glm   output_environment_interaction  +9.0 | [+3.3, +15.6] | [+1.1, +17.9]
+  glm   schema_minus_jj                 -2.1 | [-5.2, +0.0] | [-6.2, +0.0]
+  glm   xml_minus_json                  +3.4 | [+1.0, +6.2] | [+0.0, +7.4]
+  luna  output_environment_interaction  -4.3 | [-8.3, -1.0] | [-10.0, +0.0]
+  luna  schema_minus_jj                 +2.1 | [-2.1, +7.3] | [-4.2, +8.3]
+  luna  xml_minus_json                  +0.0 | [-3.1, +2.7] | [-4.2, +3.7]
+  muse  output_environment_interaction  +9.4 | [-1.0, +19.8] | [-6.2, +24.0]
+  muse  schema_minus_jj                 -7.3 | [-20.8, +6.2] | [-26.0, +11.5]
+  muse  xml_minus_json                  +1.6 | [-4.7, +7.3] | [-6.8, +9.9]
+  reproduced all 9 stored estimates and 95% intervals exactly
+## usage per known-usage request, main panel
+  glm: requests 1559 known 1557 output/request 116.3 reasoning share 50.0% visible(non-reasoning)/request 58.1
+  luna: requests 1381 known 1380 output/request 89.2 reasoning share 41.0% visible(non-reasoning)/request 52.6
+  muse: requests 1504 known 1504 output/request 692.4 reasoning share 88.2% visible(non-reasoning)/request 81.4
+  muse responses with commentary: 681, output/request 707.6, reasoning share 86.9%
+  muse responses without commentary: 823, output/request 679.7, reasoning share 89.4%
+## worked example gold: {"family": "fulfillment", "allocation": [{"sku": "tea", "quantity": 2}, {"sku": "cup", "quantity": 3}], "dispatch_existing": [], "revision": 2}
+  public case: {"assets":{"order_ids":["order-567020ee916f49ad0954","archive"]},"case_id":"case-9eff02fc6eb32545f6bf","family":"fulfillment","metadata":{"destination":"Dock 2","priority":[],"target_order":"order-567020ee916f49ad0954","unit_limit":0},"task":"Allocate all remaining lines, or nothing if any line is short. Finish explicitly when done. Follow public family rules."}
+  JSON: {"calls":[{"arguments":{"order_id":"order-567020ee916f49ad0954"},"tool":"read_order"}]}
+  XML : <calls><call><tool>read_order</tool><arguments><order_id>order-567020ee916f49ad0954</order_id></arguments></call></calls>
+  JSON: {"calls":[{"arguments":{"items":[{"quantity":2,"sku":"tea"},{"quantity":3,"sku":"cup"}],"order_id":"order-567020ee916f49ad0954","revision":0},"tool":"reserve"}]}
+  XML : <calls><call><tool>reserve</tool><arguments><items><item><quantity>2</quantity><sku>tea</sku></item><item><quantity>3</quantity><sku>cup</sku></item></items><order_id>order-567020ee916f49ad0954</order_id><revision>0</revision></arguments></call></calls>
+  JSON: {"calls":[{"arguments":{"address":"Dock 2","reservation_id":"r_49eeeeee399f053825d8"},"tool":"dispatch"},{"arguments":{"summary":"Allocated all remaining lines and dispatched them to Dock 2."},"tool":"finish"}]}
+  XML : <calls><call><tool>dispatch</tool><arguments><address>Dock 2</address><reservation_id>r_49eeeeee399f053825d8</reservation_id></arguments></call><call><tool>finish</tool><arguments><summary>Allocated all remaining lines and dispatched them to Dock 2.</summary></arguments></call></calls>
+## done

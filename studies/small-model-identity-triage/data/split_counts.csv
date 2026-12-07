@@ -1,0 +1,8 @@
+split,persons
+train,37311
+dev,5934
+cal,5930
+test,5970
+test_real,233
+gold,0
+refused,0

@@ -1,0 +1,26 @@
+{
+  "_comment": "Facts recorded in the experiment log but not derivable from the anonymized rows. Source: the internal experiment record of 2026-10-02 (ordering experiment, rounds 1-3).",
+  "attendees": 366,
+  "goals": 10,
+  "goal_source": "inferred by the product pipeline, not typed by members",
+  "candidates_per_goal": 50,
+  "candidate_pool": "the existing search's top 50 for that goal",
+  "r2_mean_tokens": {
+    "input": 5800,
+    "output": 70,
+    "note": "Documented mean usage of a 50-card rerank call, rounded in the record ('about 5,800 tokens in and 70 out'). Per-call R2 usage rows were not saved."
+  },
+  "list_prices_usd_per_million_tokens": {
+    "gemini-3.8-flash": {"input": 0.75, "output": 3.75},
+    "gemini-3.5-flash-lite": {"input": 0.30, "output": 2.50},
+    "gemini-3.1-flash-lite": {"input": 0.25, "output": 1.50},
+    "small-ranking-model (jev-1.13.0)": {"input": 0.042, "output": 0}
+  },
+  "latency_measured_from": "a laptop, warm calls, wall clock around one HTTPS request",
+  "paid_spend_usd": {
+    "round_1": 0.23,
+    "round_2": 0.236,
+    "round_3": 0.19,
+    "graders": 0
+  }
+}

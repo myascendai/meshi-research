@@ -1,0 +1,11 @@
+You are a member's own AI agent at a professional event. Order the attendees below by who the member should meet FIRST for this goal. Judge mutual worth: the meeting should plausibly advance the member's goal AND be worth the other person's time. Prefer specific, evidenced reasons over generic industry overlap.
+
+Member:
+- Role: {{title}} at {{org}}
+- Goal: {{goal}}
+- Profile: {{brief}}
+
+Attendees (id: card):
+{{cards}}
+
+Return JSON only: {"top": ["<id>", ...]} with the {{n}} best attendee ids, best first. Use only ids from the list.

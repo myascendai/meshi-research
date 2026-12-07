@@ -1,0 +1,16 @@
+phase,model,condition,success,planned,known,unknown,unsupported,unstarted,rate_known,weighted_estimate,planned_low,planned_high
+heldout,muse,jj,48,96,96,0,0,0,0.5,0.5,0.5,0.5
+heldout,muse,jx,45,96,96,0,0,0,0.46875,0.46875,0.46875,0.46875
+heldout,muse,sj,41,96,96,0,0,0,0.4270833333333333,0.42708333333333337,0.42708333333333337,0.42708333333333337
+heldout,muse,xj,45,96,96,0,0,0,0.46875,0.46875,0.46875,0.46875
+heldout,muse,xx,51,96,96,0,0,0,0.53125,0.53125,0.53125,0.53125
+recipe,muse,jj,1,8,8,0,0,0,0.125,0.125,0.125,0.125
+recipe,muse,jj_escape,4,8,8,0,0,0,0.5,0.5,0.5,0.5
+recipe,muse,jj_finish,3,8,8,0,0,0,0.375,0.375,0.375,0.375
+recipe,muse,jj_vocab,4,8,8,0,0,0,0.5,0.5,0.5,0.5
+recipe,muse,xj,3,8,8,0,0,0,0.375,0.375,0.375,0.375
+recipe,muse,xj_escape,4,8,8,0,0,0,0.5,0.5,0.5,0.5
+recipe,muse,xj_finish,3,8,8,0,0,0,0.375,0.375,0.375,0.375
+recipe,muse,xj_vocab,4,8,8,0,0,0,0.5,0.5,0.5,0.5
+fidelity,muse,jj,1,24,1,0,0,23,1.0,,0.041666666666666664,1.0
+fidelity,muse,xj,0,24,0,1,0,23,,,0.0,1.0

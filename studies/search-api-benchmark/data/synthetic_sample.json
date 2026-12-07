@@ -1,0 +1,39 @@
+{
+  "_comment": "Entirely fictional people and companies, for exercising scripts/run_benchmark.ts end to end. Usernames are made up; a live run will score them as misses.",
+  "positives": [
+    {
+      "id": "syn_pos_001",
+      "name": "Ada Example, MBA",
+      "title": "Head of Partnerships",
+      "company": "Example Corp",
+      "previous_company": "Sample Labs",
+      "linkedin_username": "ada-example-synthetic-000001"
+    },
+    {
+      "id": "syn_pos_002",
+      "name": "Bram Placeholder",
+      "title": "Event Producer",
+      "company": "Fictional Events Ltd",
+      "previous_company": null,
+      "linkedin_username": "bram-placeholder-synthetic-000002"
+    }
+  ],
+  "pairs": [
+    {
+      "id": "syn_pair_001",
+      "name": "quill fixture",
+      "members": [
+        { "company": "Demo Industries", "linkedin_username": "quill-fixture-synthetic-000003" },
+        { "company": "Mock Ventures", "linkedin_username": "quill-fixture-synthetic-000004" }
+      ]
+    }
+  ],
+  "negatives": [
+    {
+      "id": "syn_neg_001",
+      "name": "Dana Nobody",
+      "title": "Founder",
+      "company": "Imaginary Widgets"
+    }
+  ]
+}

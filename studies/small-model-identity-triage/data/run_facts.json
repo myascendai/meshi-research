@@ -1,0 +1,22 @@
+{
+  "ettin_training_run": {
+    "gpu": "1x A100 SXM4 40GB (rented)",
+    "price_usd_per_hour": 1.99,
+    "launch_to_teardown_hours": 4.179,
+    "training_start_to_teardown_hours": 4.001,
+    "epochs": 2,
+    "batch_size": 8,
+    "max_tokens": 256,
+    "seed": 1729
+  },
+  "gemini_rate_pin": {
+    "model": "gemini-3.1-flash-lite",
+    "input_usd_per_million_tokens": 0.25,
+    "output_usd_per_million_tokens": 1.5,
+    "accessed_on": "2026-10-19"
+  },
+  "frozen_dev_thresholds": {
+    "ettin": 0.9876459826549369,
+    "minilm_seed2027": 0.9837809018276931
+  }
+}

@@ -1,0 +1,7 @@
+phase,model,requests,input_tokens,output_tokens,reasoning_tokens,input_tokens_unknown_requests,output_tokens_unknown_requests,reasoning_tokens_unknown_requests
+heldout,glm,1559,5573538,181005,90544,2,2,2
+heldout,luna,1381,2179625,123062,50478,1,1,1
+recipe,glm,242,832585,23853,10139,0,0,0
+recipe,luna,219,310712,18893,7580,0,0,0
+fidelity,glm,2,3058,278,177,1,1,1
+fidelity,luna,29,28618,2914,1027,1,1,1

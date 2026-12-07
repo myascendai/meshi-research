@@ -1,0 +1,22 @@
+{
+  "_comment": "Entirely fictional member, goal and attendees, for exercising scripts/rerank_harness.py end to end. Real runs used 50 cards per goal; this sample has 6. Field caps match the experiment: member brief 1,200 characters, card brief 350, up to 2 card goals of 120 characters each.",
+  "goal": {
+    "goal_id": "goal_syn_01",
+    "member": {
+      "title": "Founder",
+      "org": "Example Robotics",
+      "brief": "Builds warehouse picking robots for mid-size grocers. Previously led hardware at a fictional drone startup.",
+      "goal": "Find a pilot customer among regional grocery chains for an autonomous picking arm."
+    }
+  },
+  "candidates": [
+    {"cand_id": "cand_syn_001", "title": "VP Operations", "org": "Sample Fresh Markets", "brief": "Runs distribution centres for a 40-store regional grocer and is modernising order picking.", "goals": ["Evaluate automation vendors for our two distribution centres", "Cut overnight picking labour costs"]},
+    {"cand_id": "cand_syn_002", "title": "Partner", "org": "Placeholder Ventures", "brief": "Seed investor in logistics software. Does not invest in hardware.", "goals": ["Meet SaaS founders in supply chain"]},
+    {"cand_id": "cand_syn_003", "title": "Head of Supply Chain Innovation", "org": "Fictional Foods Co-op", "brief": "Leads pilots of new warehouse technology across a grocery co-operative.", "goals": ["Run two robotics pilots this year"]},
+    {"cand_id": "cand_syn_004", "title": "Wedding Photographer", "org": "Demo Studio", "brief": "Photographs weddings and corporate headshots.", "goals": ["Book more corporate events"]},
+    {"cand_id": "cand_syn_005", "title": "Robotics Engineer", "org": "Mock Automation Labs", "brief": "Designs gripper hardware for food-safe picking.", "goals": ["Find a startup to join", "Learn about grocery operations"]},
+    {"cand_id": "cand_syn_006", "title": "Marketing Director", "org": "Imaginary Apparel", "brief": "Brand marketing for a clothing label.", "goals": []}
+  ],
+  "expected_output_shape": {"top": ["c1", "c3", "c5"]},
+  "_note_ids": "The harness sends short ids c1..cN to the model in card order and maps them back to cand_id, so no entity id reaches the model."
+}

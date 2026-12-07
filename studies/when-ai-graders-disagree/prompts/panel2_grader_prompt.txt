@@ -1,0 +1,29 @@
+# Panel 2 grader prompt (verbatim rubric). Each of 3 graders ran as a fresh, tool-less CLI session
+# (a Sonnet-class model), 8 candidates per call, with its own seeded shuffle of the pool.
+# The rubric below was followed directly by a JSON packet (see "Packet").
+
+## Rubric (sent first, verbatim)
+Blind reciprocal-value panel. Grade each candidate independently from BOTH full public profiles and the member's specific current goal. Strong=clear concrete useful benefit both directions; plausible=credible non-generic benefit both directions but weaker evidence; poor=one-sided, irrelevant, speculative/generic networking. Inferred goals are hypotheses, not stated intent. Do not invent willingness or needs. Return ONLY JSON {"labels":[{"id":"UUID","label":"strong|plausible|poor","member_benefit":true|false,"candidate_benefit":true|false,"reason":"short concrete evidence both directions"}]}. Exactly one entry per supplied candidate. No rankings or arm labels exist in this packet.
+
+## Packet (appended as JSON)
+{"member_goal": {goal record}, "member": {full profile}, "candidates": [{full profile}, ... 8]}
+
+A "full profile" here was: latest profile summary (not cut), current role and organization, ALL live
+public goals, all review-visible traits, and all active public career records. No private notes or
+conversations. (Panel 1, by contrast, saw a short card: role, org, the first 600 characters of the
+summary, and up to two goals.)
+
+## Label
+Majority of the 3 graders; a three-way split counts as "plausible". "good" = strong or plausible.
+The per-grader member_benefit and candidate_benefit flags are released in data/panel2_pool.csv;
+the free-text "reason" field is not released (it names real people).
+
+## Planted controls (Panel 2)
+A fresh independent reviewer (an Opus-class model) re-validated Panel 1's planted good people
+against the current full profiles and kept two per goal:
+  "Independently validate prior full-profile-selected controls, using CURRENT full context. Select TWO
+  known-good reciprocal introduction controls for the member goal. Both people must benefit concretely
+  from their full public context. No merely generic networking. ... If no two unambiguous controls
+  exist, return fewer and explain uncertainty."
+Panel 2's gate: every grader (not just the majority) had to rate both controls strong or plausible
+with member_benefit and candidate_benefit both true. Panel 2 had no planted poor controls.
