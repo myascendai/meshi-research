@@ -16,7 +16,7 @@ data/run_metadata.json          run window, flags, list prices, negative-verific
 data/cache_probe.csv            repeat-call latencies behind the post's caching note
 data/synthetic_sample.json      fictional input for the runner
 scripts/reproduce_metrics.py    recompute + assert every published figure (offline, stdlib only)
-scripts/run_benchmark.ts        standalone runner (Node >= 22.18 or Deno; no dependencies)
+scripts/run_benchmark.ts        standalone runner (Node >= 22.18 or Bun; no dependencies)
 ```
 
 ## Reproduce the published numbers
@@ -43,8 +43,7 @@ Keys are read only from `RAPIDAPI_KEY`, `APIFY_API_TOKEN`, `EXA_API_KEY`, `TAVIL
 exa_people,parallel_fast`, `--num-results 10`, `--timeout-ms 45000`, `--vendor-rpm 60`,
 `--keep-urls` (keep raw URLs in your own output; off by default). Each call is appended to the output
 file as it completes, in the schema of `results_anonymized.jsonl`, so `reproduce_metrics.py`'s
-functions apply to your own runs. Deno: `deno run --allow-read --allow-write --allow-env --allow-net
-scripts/run_benchmark.ts ...`.
+functions apply to your own runs. Bun: `bun scripts/run_benchmark.ts ...`.
 
 The synthetic sample's people and usernames are invented, so a live run on it exercises the pipeline
 but scores misses. To benchmark properly, supply people whose profile usernames you know.
