@@ -3,7 +3,7 @@
  *
  * A self-contained port of the harness that produced the 2026-09-17 run
  * (5 search configurations x 3 query masks, exact-username scoring). No
- * dependencies; runs on Node >= 22.18 (native type stripping) or Deno.
+ * dependencies; runs on Node >= 22.18 (native type stripping) or Bun.
  *
  *   node scripts/run_benchmark.ts --input data/synthetic_sample.json --dry-run
  *   node scripts/run_benchmark.ts --self-test
